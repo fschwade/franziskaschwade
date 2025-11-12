@@ -18,8 +18,9 @@ Visit my [Tableau Public](https://public.tableau.com/app/profile/franziskaschwad
 <img src="https://github.com/fschwade/fschwade/blob/main/tableau-public-screenshot.jpg" width=550>
 
 ## Certifications
+<a href="https://trailhead.salesforce.com/en/credentials/verification/" target="_blank"><img src="https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MA8MG&oid=00DF0000000gZsu&lastMod=1746778751000" width=110></a> 
 <a href="https://www.credly.com/badges/a5a93890-f727-4c03-aa67-a0840a67fa67/public_url" target="_blank"><img src="https://images.credly.com/size/110x110/images/14744318-8d6a-49c3-971d-6a4a0f524925/Certification_Designer_Core.png" width=110></a> 
-<a href="https://www.credly.com/badges/44f70b02-870c-488e-b259-737fa7ef3cd7/public_url" target="_blank"><img src="https://images.credly.com/images/58b06a5f-aee6-4a11-ac53-da36d5f70e8e/image.png" width=110></a> 
+<a href="https://www.credly.com/badges/44f70b02-870c-488e-b259-737fa7ef3cd7/public_url" target="_blank"><img src="https://drm.my.salesforce.com/servlet/servlet.ImageServer?id=015Rf00000MAEbJ&oid=00DF0000000gZsu&lastMod=1746778793000" width=110></a> 
 <a href="https://www.credly.com/badges/e67a0b33-117e-4b04-84ad-bbcf1547666d/public_url" target="_blank"><img src="https://images.credly.com/size/110x110/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png" width=110></a>
 
 ## Contact
