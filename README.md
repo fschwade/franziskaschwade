@@ -24,4 +24,4 @@ Visit my [Tableau Public](https://public.tableau.com/app/profile/franziskaschwad
 <a href="https://www.credly.com/badges/e67a0b33-117e-4b04-84ad-bbcf1547666d/public_url" target="_blank"><img src="https://images.credly.com/size/110x110/images/d41de2b7-cbc2-47ec-bcf1-ebecbe83872f/GCC_badge_DA_1000x1000.png" width=110></a>
 
 ## Contact
-[LinkedIn/FranziskaSchwade](https://linkedin.com/franziskaschwade)
+[LinkedIn/FranziskaSchwade](https://linkedin.com/in/franziskaschwade)
