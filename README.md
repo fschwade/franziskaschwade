@@ -2,7 +2,6 @@
 
 I'm an Integrated Designer turned **Data Analytics Consultant** based in **Bremen, Germany**.<br> 
 
-- currently working as Data School Consultant @ The Data School Germany / The Information Lab Germany <br>
 - open for work
 - looking for jobs in Berlin, Bremen or remote
 
